@@ -8,9 +8,10 @@
   "main": "index.js",
   "scripts": {
     "start": "node dist/app.js",
-    "build":"babel src --out-dir dist"
+    "build": "babel src --out-dir dist"
   },
   "dependencies": {
+    "body-parser": "^2.2.1",
     "express": "^5.2.1"
   },
   "devDependencies": {
